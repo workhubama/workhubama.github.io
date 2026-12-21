@@ -1,0 +1,102 @@
+/* WORKHUBAMA dark color scheme.
+   Keep the site's teal identity while reducing glare and preserving contrast. */
+[data-md-color-scheme="slate"] {
+  color-scheme: dark;
+
+  --wh-ink: #e3eceb;
+  --wh-muted: #a6b8b6;
+  --wh-teal: #70c2bb;
+  --wh-teal-dark: #123f3e;
+  --wh-line: #3a5050;
+  --wh-surface: #263a3a;
+
+  --md-primary-fg-color: #155e5b;
+  --md-primary-fg-color--dark: #104b4a;
+  --md-primary-fg-color--light: #2b817c;
+  --md-accent-fg-color: #70c2bb;
+  --md-default-fg-color: #e3eceb;
+  --md-default-fg-color--light: #a6b8b6;
+  --md-default-bg-color: #1c292d;
+  --md-default-bg-color--light: #243338;
+  --md-default-bg-color--lighter: #293a3f;
+  --md-default-bg-color--lightest: #31454a;
+  --md-code-bg-color: #26383d;
+
+  --md-footer-bg-color: #172326;
+  --md-footer-bg-color--dark: #121c1f;
+  --md-footer-fg-color: #dce8e6;
+  --md-footer-fg-color--light: #a6b8b6;
+  --md-footer-fg-color--lighter: #819795;
+}
+
+[data-md-color-scheme="slate"] .md-typeset {
+  color: var(--wh-ink);
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #edf5f3;
+}
+
+[data-md-color-scheme="slate"] .md-typeset hr,
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th,
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) td {
+  border-color: var(--wh-line);
+}
+
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--nested > .md-nav {
+  border-left-color: #49615f;
+}
+
+[data-md-color-scheme="slate"] .md-nav--primary > .md-nav__list > .md-nav__item:first-child > .md-nav__link,
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--nested > .md-nav .md-nav__link--active {
+  color: var(--wh-teal);
+}
+
+[data-md-color-scheme="slate"] .md-footer {
+  border-top-color: var(--wh-line);
+}
+
+[data-md-color-scheme="slate"] .md-footer-meta {
+  border-top-color: var(--wh-line);
+}
+
+[data-md-color-scheme="slate"] .md-footer-meta a:hover,
+[data-md-color-scheme="slate"] .md-footer__link:hover {
+  color: var(--wh-teal);
+}
+
+/* Homepage cards use explicit light surfaces in the base stylesheet. */
+[data-md-color-scheme="slate"] .wh-card {
+  border-color: var(--wh-line);
+  background: #26383d;
+  color: var(--wh-ink) !important;
+}
+
+[data-md-color-scheme="slate"] a.wh-card:hover {
+  border-color: var(--wh-teal);
+  background: #2b4144;
+}
+
+[data-md-color-scheme="slate"] .wh-card__number,
+[data-md-color-scheme="slate"] .wh-card__arrow {
+  color: var(--wh-teal);
+}
+
+[data-md-color-scheme="slate"] .wh-card > span:nth-of-type(2) {
+  color: var(--wh-muted);
+}
+
+[data-md-color-scheme="slate"] .wh-card--planned {
+  background: #223438;
+}
+
+[data-md-color-scheme="slate"] .wh-card__status {
+  color: #9aacab;
+}
+
+/* The hero remains recognizably WORKHUBAMA in both color schemes. */
+[data-md-color-scheme="slate"] .wh-hero {
+  background: #104b4a;
+}
