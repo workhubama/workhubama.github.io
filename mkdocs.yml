@@ -57,8 +57,6 @@ nav:
       - Overview: content/index.md
       - Our Approach: content/our-approach.md
       - Working Model: content/documentation-layout-sample.md
-  - English Skills:
-      - Speaking & Conversation: skills/speaking.md
 
 exclude_docs: |
   /content/**/*.md
