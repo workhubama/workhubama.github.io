@@ -273,3 +273,9 @@ a.wh-card:hover { border-color: var(--wh-teal); background: #f8fbfa; transform: 
   .wh-card-grid { grid-template-columns: 1fr; }
   .wh-card { min-height: 175px; }
 }
+
+/* Keep the long primary section label on a single line. */
+.md-nav--primary .md-nav__item--nested > .md-nav__link {
+  font-size: .66rem;
+  white-space: nowrap;
+}
