@@ -274,8 +274,7 @@ a.wh-card:hover { border-color: var(--wh-teal); background: #f8fbfa; transform: 
   .wh-card { min-height: 175px; }
 }
 
-
-/* Match the Eng4Kor single-line test treatment for the temporary menu item. */
+/* Keep the single-line treatment available for the Speaking & Conversation menu item. */
 .md-nav--primary .md-nav__link[href*="skills/speaking"] {
   font-size: .66rem;
   white-space: nowrap;
