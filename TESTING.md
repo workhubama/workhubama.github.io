@@ -61,12 +61,15 @@ The workflow uploads the HTML report and diagnostics as `workhubama-playwright-r
 
 ## Validation Status
 
-The initial deployed Chromium regression suite is validated.
+The deployed Chromium regression suite is validated.
 
-- Deployment revision: `916d7e723b2dc3c612dd05aff1eab7ed205b43fd`
-- Deployment workflow run: `51394120204` — successful.
-- Browser workflow run: `51394289998` — successful.
-- Result: 3 tests passed in Chromium.
+- Validation date: 2026-12-24 (Korea Standard Time)
+- Tested source revision: `eecf372694b485d68717daccb14eed99561e818c`
+- Deployment workflow run: [51394772511](https://github.com/workhubama/workhubama.github.io/actions/runs/51394772511) — successful.
+- Browser workflow run: [51394915031](https://github.com/workhubama/workhubama.github.io/actions/runs/51394915031) — successful.
+- Browser: Chromium
+- Deployed revision checkout, Node.js setup, Playwright installation, Chromium installation, deployed-site availability check, browser regression tests, and report upload all succeeded.
+- Report artifact: `workhubama-playwright-results` — uploaded successfully; retained for 14 days.
 - Verified coverage: homepage-to-overview navigation, Our Approach navigation and guidance, and Working Model content with its Mermaid diagram.
 
 This is an initial regression baseline, not complete site coverage. Add further tests when additional critical user journeys are identified.
