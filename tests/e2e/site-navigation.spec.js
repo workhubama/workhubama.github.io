@@ -17,12 +17,17 @@ test.describe("WORKHUBAMA documentation", () => {
 
   test("navigates to Our Approach and displays its core guidance", async ({ page }) => {
     await page.goto("/content/");
-    await page.getByRole("link", { name: "Our Approach" }).click();
+    await page.getByRole("navigation", { name: "Navigation" })
+      .getByRole("link", { name: "Our Approach" }).click();
 
     await expect(page).toHaveURL(/\/content\/our-approach\/$/);
     await expect(page.getByRole("heading", { name: "Our Approach" })).toBeVisible();
-    await expect(page.getByText("Consider the whole life of the work")).toBeVisible();
-    await expect(page.getByText("Build with direction. Manage with purpose. Grow continuously.")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: /Consider the whole life of the work/ })
+    ).toBeVisible();
+    await expect(
+      page.getByRole("blockquote").getByText(/Build with direction/)
+    ).toBeVisible();
   });
 
   test("loads the working model page with its workflow diagram content", async ({ page }) => {
@@ -30,7 +35,9 @@ test.describe("WORKHUBAMA documentation", () => {
     await expect(
       page.getByRole("heading", { name: "Project Progress Management: A Working Model" })
     ).toBeVisible();
-    await expect(page.getByText("A simple hierarchy of work")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: /A simple hierarchy of work/ })
+    ).toBeVisible();
     await expect(page.locator(".mermaid")).toBeVisible();
   });
 });
