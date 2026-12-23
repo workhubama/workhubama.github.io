@@ -58,3 +58,7 @@ These tests establish a starting point for navigation and content rendering. The
 - Keep browser infrastructure changes separate from unrelated content or design work.
 
 The workflow uploads the HTML report and diagnostics as `workhubama-playwright-results`, retained for 14 days.
+
+## Validation Status
+
+The initial browser suite has been added. The environment is not considered validated until the deployment-triggered Chromium run completes successfully.
