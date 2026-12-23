@@ -61,4 +61,12 @@ The workflow uploads the HTML report and diagnostics as `workhubama-playwright-r
 
 ## Validation Status
 
-The initial browser suite has been added. The environment is not considered validated until the deployment-triggered Chromium run completes successfully.
+The initial deployed Chromium regression suite is validated.
+
+- Deployment revision: `916d7e723b2dc3c612dd05aff1eab7ed205b43fd`
+- Deployment workflow run: `51394120204` — successful.
+- Browser workflow run: `51394289998` — successful.
+- Result: 3 tests passed in Chromium.
+- Verified coverage: homepage-to-overview navigation, Our Approach navigation and guidance, and Working Model content with its Mermaid diagram.
+
+This is an initial regression baseline, not complete site coverage. Add further tests when additional critical user journeys are identified.
