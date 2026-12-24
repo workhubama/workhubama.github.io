@@ -328,7 +328,10 @@ a.wh-card:hover { border-color: var(--wh-teal); background: #f8fbfa; transform: 
     line-height: 1;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    pointer-events: auto;
   }
+  .site-mobile-navigation-button:disabled { opacity: .35; cursor: default; }
   .site-mobile-navigation-button:active { background: var(--md-code-bg-color); }
   .site-mobile-navigation-button:focus-visible {
     outline: 2px solid var(--md-accent-fg-color);
