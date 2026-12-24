@@ -48,8 +48,11 @@ markdown_extensions:
       permalink: true
 
 extra_css:
-  - stylesheets/workhubama.css
+  - stylesheets/workhubama.css?v=20261225-01
   - stylesheets/workhubama-dark.css
+
+extra_javascript:
+  - javascripts/mobile-navigation.js?v=20261225-01
 
 nav:
   - Home: index.md
