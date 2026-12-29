@@ -2,8 +2,9 @@ name: Build and Deploy WORKHUBAMA
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  schedule:
+    - cron: "5 15 31 12 *"
   workflow_dispatch:
 
 permissions:
@@ -19,27 +20,25 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
+      - uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: requirements.txt
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-
       - name: Install MkDocs dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
-
+      - name: Update copyright year
+        run: |
+          YEAR="$(date -u +%Y)"
+          sed -i -E "s/(&copy; )[0-9]{4}/\\1${YEAR}/" mkdocs.yml
       - name: Build documentation
         run: python -m mkdocs build --clean --strict
-
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -55,5 +54,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-# Deployment is built and published by this MkDocs workflow.
