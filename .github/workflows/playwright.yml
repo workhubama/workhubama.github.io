@@ -1,6 +1,15 @@
 name: WORKHUBAMA browser regression tests
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "tests/e2e/**"
+      - "package.json"
+      - "package-lock.json"
+      - "playwright.config.js"
+      - ".github/workflows/playwright.yml"
   workflow_run:
     workflows:
       - Build and Deploy WORKHUBAMA
@@ -17,7 +26,7 @@ concurrency:
 
 jobs:
   browser-tests:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
