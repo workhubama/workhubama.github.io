@@ -20,6 +20,7 @@ WORKHUBAMA looks at this through actual project work. The intention is to make u
 ## Start here
 
 - [Our Approach](our-approach.md): the principles that guide how we think about project progress.
+- [Thinking as a Trainable Skill](thinking-as-a-trainable-skill.md): developing the ability to examine necessary work, discover useful questions, and respond effectively.
 - [Project Progress Management: A Working Model](documentation-layout-sample.md): an illustrative example of organizing work and progress information.
 
 !!! note "Scope"
