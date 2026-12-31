@@ -20,6 +20,7 @@ WORKHUBAMA는 실제 프로젝트 업무를 통해 이러한 관점을 살펴봅
 ## 여기서 시작하기
 
 - [우리의 접근 방식](our-approach.md): 프로젝트 진행을 바라보는 원칙
+- [생각하는 능력은 훈련할 수 있다](thinking-as-a-trainable-skill.md): 해야 하는 일을 살펴보고, 그 안에서 의미 있는 질문을 발견하며, 효과적으로 대응하는 능력
 - [프로젝트 진행 관리: 작업 모델](documentation-layout-sample.md): 업무와 진행 정보를 구성하는 예시
 
 !!! note "범위"
