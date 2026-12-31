@@ -61,6 +61,7 @@ nav:
       - Overview: content/index.md
       - Our Approach: content/our-approach.md
       - Thinking as a Trainable Skill: content/thinking-as-a-trainable-skill.md
+      - Understanding Member and Account: content/member-and-account.md
       - Working Model: content/documentation-layout-sample.md
   - Standards & Guidelines:
       - Overview: standards/index.md
@@ -92,3 +93,4 @@ exclude_docs: |
   !/content/our-approach.md
   !/content/documentation-layout-sample.md
   !/content/thinking-as-a-trainable-skill.md
+  !/content/member-and-account.md
