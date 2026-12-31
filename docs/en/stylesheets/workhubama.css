@@ -274,6 +274,13 @@ a.wh-card:hover { border-color: var(--wh-teal); background: #f8fbfa; transform: 
   .wh-card { min-height: 175px; }
 }
 
+/* Keep System & Application on two lines in every sidebar state. */
+.md-nav--primary .md-nav__link[href*="system-application"] .md-ellipsis {
+  display: inline-block;
+  width: 4.5rem;
+  white-space: normal;
+}
+
 /* Keep the single-line treatment available for the Speaking & Conversation menu item. */
 .md-nav--primary .md-nav__link[href*="skills/speaking"] {
   font-size: .66rem;
