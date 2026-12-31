@@ -9,6 +9,8 @@ Choose names based on the business meaning of the concept, not on a literal tran
 - [Products & Commerce](products-commerce.md)
 - [Classification & Grouping](classification-grouping.md)
 - [System & Application](system-application.md)
+- [Content & Media](content-media.md)
+- [Lead vs. Leader](lead-vs-leader.md)
 
 ## Decision rule
 
