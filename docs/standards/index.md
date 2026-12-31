@@ -4,6 +4,11 @@ This section defines shared standards for naming, terminology, and data modeling
 
 The goal is practical consistency—not rigid rules for their own sake. Use these standards as the default when creating a new project, database, API, or documentation set. Record a deliberate exception when a project has a valid reason to differ.
 
+## Editions
+
+- [English Edition](index.md)
+- [한국어판](ko/index.md)
+
 ## Standards
 
 - [Naming Conventions](naming-conventions/index.md): how to name databases, tables, columns, and relationships.
