@@ -83,7 +83,7 @@ An Account can remain stable while the activities associated with it change.
 
 A trainee may pause a one-year training program to support the company, return later, and complete the program over a longer period. The pause does not require a new Account. The status and dates of the relevant training participation should be recorded in the activity or participation records.
 
-The same principle applies across learning environments. Consider a person who spends four years at a Training University, four years at a Growth University, and two years at a Graduate School.
+The same principle applies across learning environments. Consider the journey of a trainee who spends four years at Training University, four years at Growth University, and two years at Growth Graduate School before becoming a professor.
 
 The person may take on a different role at each institution and eventually become a professor. Yet the earlier learning tasks, outcomes, and experience may remain relevant to later development and teaching.
 
