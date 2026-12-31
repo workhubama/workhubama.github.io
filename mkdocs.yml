@@ -60,6 +60,7 @@ nav:
   - Project Progress Management:
       - Overview: content/index.md
       - Our Approach: content/our-approach.md
+      - Thinking as a Trainable Skill: content/thinking-as-a-trainable-skill.md
       - Working Model: content/documentation-layout-sample.md
   - Standards & Guidelines:
       - Overview: standards/index.md
@@ -90,3 +91,4 @@ exclude_docs: |
   !/content/index.md
   !/content/our-approach.md
   !/content/documentation-layout-sample.md
+  !/content/thinking-as-a-trainable-skill.md
