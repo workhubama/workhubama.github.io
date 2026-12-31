@@ -39,6 +39,16 @@ A useful approach makes important principles visible in the work itself:
 
 The aim is not to create paperwork for its own sake. Records and procedures should help people understand, continue, verify, and improve the work.
 
+## Model relationships around the work
+
+The same principle applies to database design. In a finalized database diagram, tables connected through relations may appear to form parent-child structures or group-and-member relationships because of their placement or the direction of their connections. However, table relationships should not be interpreted merely as hierarchies or membership structures.
+
+A relation represents a structural connection in the database, but it should also serve as a design expression of the actual responsibilities, roles, and interactions within the work.
+
+The purpose of database design is not simply to connect tables. It is to represent how the real work is carried out. When defining a relation, we should therefore ask not only whether the tables can be connected technically, but also whether that relationship is valid in the actual business context.
+
+> **Table relationships should not determine the work; an accurate understanding of the work should determine the table relationships.**
+
 ## A practical cycle
 
 The following cycle is a simple way to describe how project work can develop. It is a guiding model, not a mandatory methodology.
