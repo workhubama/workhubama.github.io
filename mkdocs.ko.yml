@@ -61,6 +61,7 @@ nav:
       - 개요: content/index.md
       - 우리의 접근 방식: content/our-approach.md
       - 생각하는 능력은 훈련할 수 있다: content/thinking-as-a-trainable-skill.md
+      - Member와 Account의 개념 이해: content/member-and-account.md
       - 작업 모델: content/documentation-layout-sample.md
   - 표준 및 지침:
       - 개요: standards/index.md
@@ -92,3 +93,4 @@ exclude_docs: |
   !/content/our-approach.md
   !/content/documentation-layout-sample.md
   !/content/thinking-as-a-trainable-skill.md
+  !/content/member-and-account.md
