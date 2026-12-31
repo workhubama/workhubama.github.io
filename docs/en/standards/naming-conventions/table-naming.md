@@ -12,6 +12,18 @@ A table name should identify the entity or relationship represented by its rows.
 - Avoid using one word for unrelated concepts. If `part` means a product component, use `work_group` for an organizational work unit.
 - Name the table for the meaning of one row, not for a screen, report, or temporary workflow.
 
+
+!!! info "Why Use Singular Table Names?"
+
+    A table represents an entity type, not a collection of records. Even though a table contains multiple rows, each row represents one instance of the entity, so a singular name is preferred.
+
+    This convention also keeps database naming natural and consistent with application code. In programming, plural names such as `members` are commonly used to represent collections of entities, while singular names such as `member` represent individual entities.
+
+    For example:
+    - Database table: `member`
+    - Single entity: `member`
+    - Collection: `members`
+
 ## Examples
 
 | Concept | Preferred name | Notes |
