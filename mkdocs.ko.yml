@@ -2,7 +2,7 @@ site_name: WORKHUBAMA
 site_description: 프로젝트 진행 관리 — 개념, 업무 흐름, 역할 및 실무 지침.
 site_url: https://workhubama.com/ko/
 copyright: "&copy; 2026 WORKHUBAMA. All rights reserved."
-docs_dir: docs-ko
+docs_dir: docs/ko
 site_dir: site/ko
 strict: true
 
