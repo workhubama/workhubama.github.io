@@ -60,6 +60,26 @@ nav:
       - Overview: content/index.md
       - Our Approach: content/our-approach.md
       - Working Model: content/documentation-layout-sample.md
+  - Standards & Guidelines:
+      - Overview: standards/index.md
+      - Naming Conventions:
+          - Overview: standards/naming-conventions/index.md
+          - Database Naming: standards/naming-conventions/database-naming.md
+          - Table Naming: standards/naming-conventions/table-naming.md
+          - Column Naming: standards/naming-conventions/column-naming.md
+          - Relationship Naming: standards/naming-conventions/relationship-naming.md
+      - Terminology:
+          - Overview: standards/terminology/index.md
+          - Organization & People: standards/terminology/organization-people.md
+          - Projects & Tasks: standards/terminology/projects-tasks.md
+          - Products & Commerce: standards/terminology/products-commerce.md
+          - Classification & Grouping: standards/terminology/classification-grouping.md
+          - System & Application: standards/terminology/system-application.md
+      - Data Modeling:
+          - Overview: standards/data-modeling/index.md
+          - Entity Design: standards/data-modeling/entity-design.md
+          - Relationship Design: standards/data-modeling/relationship-design.md
+          - Reference Data Design: standards/data-modeling/reference-data-design.md
 
 exclude_docs: |
   /content/**/*.md
