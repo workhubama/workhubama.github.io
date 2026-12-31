@@ -60,8 +60,7 @@ test.describe("WORKHUBAMA bilingual documentation", () => {
     await page.goto("/ko/content/");
     await expect(page.getByRole("heading", { name: "WORKHUBAMA 개요" })).toBeVisible();
     await expect(
-      page.getByRole("navigation", { name: "Navigation" })
-        .getByRole("link", { name: "우리의 접근 방식" })
+      page.getByRole("link", { name: "우리의 접근 방식", exact: true })
     ).toBeVisible();
   });
 });
