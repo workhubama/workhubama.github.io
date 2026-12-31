@@ -1,5 +1,6 @@
 const { test, expect } = require("@playwright/test");
 
+// Keep accessible-name assertions aligned with the full language-card label.
 test.describe("WORKHUBAMA bilingual documentation", () => {
   test("shows the language selector at the root and opens both editions", async ({ page }) => {
     await page.goto("/");
